@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/brand/hero-dark.webp">
-    <img src="docs/brand/hero-light.webp" alt="HERO_ALT_TODO" width="100%">
+    <img src="docs/brand/hero-light.webp" alt="Forecasting absenteeism: an earlier exploration with time-series analysis, feature engineering and machine learning. Beside the words, an illustration of a calendar with a few highlighted days flowing into a trend line with a dotted forecast and an uncertainty band, and two groups of plain pawn figures for two departments." width="100%">
   </picture>
 </p>
 
